@@ -10,3 +10,4 @@ storage/
 *~
 # Config
 .config/gh/
+.bash_history
